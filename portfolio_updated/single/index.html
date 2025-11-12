@@ -1,0 +1,126 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Suveetha V — Portfolio (Single Page)</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <div class="brand">
+        <div class="logo">SV</div>
+        <div>
+          <div style="font-weight:700">Suveetha V</div>
+          <div style="color:var(--muted);font-size:13px">Computer Science • Frontend Developer</div>
+        </div>
+      </div>
+      <div class="nav-links" role="navigation" aria-label="section links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="cta-btn" href="#contact">Hire Me</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div>
+        <h1>Hi — I'm Suveetha V</h1>
+        <h2 class="lead">B.E. Computer Science Student · Frontend Developer · Problem Solver</h2>
+        <p class="lead">Innovative software developer skilled in React, JavaScript, C++, and building responsive web experiences. Finalist at PSG iTech Hackathon 2023.</p>
+        <p style="margin-top:14px">
+          <a class="icon" href="https://github.com/SUVEETHAVASANTHASELVIV" target="_blank" rel="noopener">GitHub</a>
+          <a class="icon" href="https://linkedin.com/in/suveetha-vasantha-selvi-v-846410258/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="icon" href="Resume_suvee.pdf" target="_blank" rel="noopener">View Resume</a>
+        </p>
+      </div>
+
+      <aside class="profile-card" aria-label="Profile card">
+        <h3>Snapshot</h3>
+        <p><strong>Location:</strong> Namakkal, Tamil Nadu, India</p>
+        <p><strong>Currently:</strong> B.E. CSE (SKCET) — CGPA 8.39</p>
+        <p><strong>Interests:</strong> Web dev, ML, System design</p>
+      </aside>
+    </section>
+
+    <section id="about" class="section">
+      <h3>About</h3>
+      <p>Innovative professional in software development, strong in algorithm design, system architecture, and code optimization. Enthusiastic participant in coding contests and hackathons.</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h3>Technical Skills</h3>
+      <div class="skills">
+        <div class="skill"><strong>Languages</strong><div class="muted">C++, Java, JavaScript, SQL</div></div>
+        <div class="skill"><strong>Frontend</strong><div class="muted">HTML, CSS, React.js</div></div>
+        <div class="skill"><strong>Backend</strong><div class="muted">Node.js, Express.js, REST APIs</div></div>
+        <div class="skill"><strong>Database</strong><div class="muted">PostgreSQL</div></div>
+        <div class="skill"><strong>Tools</strong><div class="muted">Git, GitHub, AWS (basics)</div></div>
+        <div class="skill"><strong>Soft Skills</strong><div class="muted">Public Speaking, Team Collaboration</div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h3>Projects</h3>
+      <div class="projects">
+        <div class="project">
+          <div>
+            <strong>Online Bill Payment System</strong>
+            <p class="muted">React.js — Responsive payment portal supporting UPI, cards, net-banking.</p>
+          </div>
+          <div style="text-align:right"><a class="icon" href="#" onclick="alert('Repo link not provided. Replace with your GitHub repo.')">View</a></div>
+        </div>
+        <div class="project">
+          <div>
+            <strong>Traffic Flow Optimization</strong>
+            <p class="muted">Raspberry Pi, Arduino, YOLO — Dynamic congestion control using object detection.</p>
+          </div>
+          <div style="text-align:right"><a class="icon" href="#">View</a></div>
+        </div>
+        <div class="project">
+          <div>
+            <strong>Food Recommendation System</strong>
+            <p class="muted">Full Stack — QR menus, AI suggestions, voice search, chatbot.</p>
+          </div>
+          <div style="text-align:right"><a class="icon" href="#">View</a></div>
+        </div>
+        <div class="project">
+          <div>
+            <strong>Other Coursework & Demos</strong>
+            <p class="muted">Front-end integrations, RESTful APIs, SQL-backed apps.</p>
+          </div>
+          <div style="text-align:right"><a class="icon" href="#">View</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h3>Education & Internships</h3>
+      <p><strong>B.E. Computer Science (2022–2026)</strong> — Sri Krishna College of Engineering and Technology, Coimbatore. CGPA: 8.39</p>
+      <p><strong>Internships:</strong> Frontend Developer Intern; Web Designing Intern; Full Stack Developer Intern (Coimbatore, 2024)</p>
+      <p><strong>Achievements:</strong> Finalist PSG iTech Hackathon 2023; Finalist Ignite 2023; Top 10 Team Codex 2024</p>
+    </section>
+
+    <section id="contact" class="section">
+      <h3>Contact</h3>
+      <form id="contact-form" style="display:grid;gap:12px;max-width:600px">
+        <input name="name" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)"/>
+        <input name="email" placeholder="Your email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)"/>
+        <textarea name="message" placeholder="Message" rows="5" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)"></textarea>
+        <div><button type="submit" class="cta-btn">Send message</button></div>
+      </form>
+      <p style="margin-top:12px;color:var(--muted)">Or find me on GitHub / LinkedIn above. Resume available to download.</p>
+    </section>
+
+    <footer class="footer">
+      © 2025 Suveetha V — Built with ❤️ · <a href="Resume_suvee.pdf" style="color:var(--muted)" target="_blank">Resume</a>
+    </footer>
+  </div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
